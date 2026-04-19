@@ -1,0 +1,53 @@
+/* общий стиль страницы */
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+}
+
+/* контейнер приложения */
+.container {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+/* карточка (форма и список) */
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* поля ввода */
+input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+}
+
+/* кнопки */
+button {
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* один расход */
+.expense {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* правая часть (цена + кнопка) */
+.right {
+  text-align: right;
+}
+
+/* ошибки */
+.error {
+  color: red;
+}
